@@ -147,7 +147,7 @@
 
 ## 2.00b1 
 - added send icq and aim messages if you click the icons (thx to Joseph Potechin)
-- fixed <BR> bug if you click reset in the preview (thx to Micha)
+- fixed `<BR>` bug if you click reset in the preview (thx to Micha)
 - added portuguese (thx to Arthur M. Lee)
 - fixed temp directory creation
 - added maxtext variable to set the maximum amount of text per entry
