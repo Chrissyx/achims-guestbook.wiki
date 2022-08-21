@@ -9,6 +9,8 @@ http://www.lkcc.org:8500/
 * Added missing HTML tags like `<html>`
 * Updated JavaScript `<script>` environments
 * Added missing `global` visibility and variables declarations
+* Fixed mail addresses during CSV import
+* Fixed second part phrase during search
 * Support for `https://` URLs
 * Working help pop-up window
 * Updated ICQ links and fixed MSN mail links
