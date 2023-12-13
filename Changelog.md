@@ -1,3 +1,8 @@
+## 2.100.1
+- Fixed more HTML entities
+- Fixed moderator cookie
+- Fixed PHP 8.2 deprecations
+
 ## 2.100
 - PHP 8 compatibility (minimum required version is now 5.5)
 - Reformatted whole source code
